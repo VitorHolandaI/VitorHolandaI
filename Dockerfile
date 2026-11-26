@@ -51,6 +51,20 @@ FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f666
 # trivy depois de mexer aqui, porque o resultado depende da data.
 RUN apk upgrade --no-cache
 
+# Cinco modulos dinamicos que a imagem oficial traz e que este site nao carrega
+# (nenhum `load_module` em nginx.conf nem em conf.d). Eles arrastam 31 pacotes
+# -- libgd, libx11, libxcb, libxml2, libxslt, tiff, libpng, libwebp,
+# libjpeg-turbo, freetype, libexpat e companhia -- e eram a origem de quase toda
+# CVE do scan anterior. Sem eles o zero do trivy dura em vez de voltar no
+# proximo boletim. Se algum dia for preciso image_filter, xslt, geoip, njs ou
+# acme, apague a linha correspondente aqui antes de por o `load_module`.
+RUN apk del --no-cache \
+      nginx-module-image-filter \
+      nginx-module-xslt \
+      nginx-module-geoip \
+      nginx-module-njs \
+      nginx-module-acme
+
 COPY --chown=101:101 nginx.conf /etc/nginx/nginx.conf
 COPY --chown=101:101 nginx-default.conf /etc/nginx/conf.d/default.conf
 COPY --chown=101:101 nginx-security-headers.conf /etc/nginx/security-headers.conf
