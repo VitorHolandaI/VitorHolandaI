@@ -37,8 +37,13 @@ COPY --from=pdf-builder /data/cv-en.pdf assets/cv-en.pdf
 COPY --from=pdf-builder /data/cv-pt.pdf assets/cv-pt.pdf
 RUN JEKYLL_ENV=production bundle exec jekyll build --destination /tmp/site
 
-# Stage 3: Serve only generated static files from an unprivileged nginx
-FROM nginxinc/nginx-unprivileged:1.30.4-alpine@sha256:442753882674b49ae2c1de83ed67896131c0777f56df5005e356e62bc3f7e7ce
+# Stage 3: Serve only generated static files as a non-root nginx.
+# Imagem oficial, nao a nginxinc/nginx-unprivileged: a unprivileged parou no
+# 1.30.6 e a CVE-2026-123634 (use-after-free no resolver, que o
+# `location = /api/github-views` alcanca) so tem correcao a partir do 1.30.7.
+# O nginx.conf deste repositorio faz o papel que a unprivileged fazia.
+FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+COPY --chown=101:101 nginx.conf /etc/nginx/nginx.conf
 COPY --chown=101:101 nginx-default.conf /etc/nginx/conf.d/default.conf
 COPY --chown=101:101 nginx-security-headers.conf /etc/nginx/security-headers.conf
 COPY --from=site-builder --chown=101:101 /tmp/site /usr/share/nginx/html

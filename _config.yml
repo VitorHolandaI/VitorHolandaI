@@ -71,6 +71,7 @@ exclude:
   - Session.vim
   - docker-compose.dev.yml
   - docker-compose.yml
+  - nginx.conf
   - nginx-default.conf
   - nginx-security-headers.conf
   - text.txt
