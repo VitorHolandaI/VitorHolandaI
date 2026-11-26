@@ -43,6 +43,14 @@ RUN JEKYLL_ENV=production bundle exec jekyll build --destination /tmp/site
 # `location = /api/github-views` alcanca) so tem correcao a partir do 1.30.7.
 # O nginx.conf deste repositorio faz o papel que a unprivileged fazia.
 FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+
+# O digest acima congela a imagem, o que torna o build reproduzivel e tambem
+# impede que ela receba correcao de pacote. A imagem de 2026-11-25 ja saiu com
+# libexpat e zlib atrasados, com correcao esperando no Alpine 3.24/main. Este
+# upgrade pega o que entrou no repositorio depois do build da base; rode o
+# trivy depois de mexer aqui, porque o resultado depende da data.
+RUN apk upgrade --no-cache
+
 COPY --chown=101:101 nginx.conf /etc/nginx/nginx.conf
 COPY --chown=101:101 nginx-default.conf /etc/nginx/conf.d/default.conf
 COPY --chown=101:101 nginx-security-headers.conf /etc/nginx/security-headers.conf
