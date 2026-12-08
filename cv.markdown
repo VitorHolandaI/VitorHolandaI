@@ -6,12 +6,12 @@ lang: en
 ---
 
 <div class="cv-no-print" markdown="1">
-Full version. [Short version, two pages](/cv/short/) · 🇧🇷 [Versão em Português](/cv-pt/)
+Full version. [Short version, 1 page](/cv/short/) · 🇧🇷 [Versão em Português](/cv-pt/)
 </div>
 
 ## Vitor Holanda
 
-Contact: vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
+Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
 
 [GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projects](https://bitssand.blog/projects/) · [Infra](https://bitssand.blog/infra/)
 
@@ -20,7 +20,7 @@ Contact: vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com
 
 Computer Science graduate (UFCG) combining deep hands-on expertise across critical infrastructure, systems reliability, and production AI engineering:
 
-- **Infrastructure, SRE & Reliability (~1.5 years):** As the sole sysadmin and primary on-call operator of a ~20-room research facility (SPLab), I built the infrastructure from zero. Designed and deployed ~20 VLANs across a previously flat network, upgraded cabling to stable 1 Gb/s, assembled physical servers on Proxmox/KVM, implemented deduplicated encrypted backup pipelines with Restic and ZFS RAID 10 (with recurring restore validation drills), maintained pfSense cold-standby failover, and operated observability via Checkmk and a custom NUT telemetry dashboard with 255k+ log lines collected during real power outages. Owned the full operational lifecycle: from hands-on helpdesk and hardware repairs to critical incident response and postmortem runbooks.
+- **Infrastructure, SRE & Reliability (~1.5 years):** As the sole sysadmin and primary on-call operator of a ~20-room research facility (SPLab), I built the infrastructure from zero. Designed and deployed ~20 VLANs across a previously flat network, upgraded cabling to stable 1 Gb/s, assembled physical servers on Proxmox/KVM, implemented deduplicated encrypted backup pipelines with Restic and ZFS RAID 10 (with recurring restore validation drills), maintained pfSense cold-standby failover, and operated observability via Checkmk and a custom NUT (`upslog`) telemetry dashboard with 255k+ readings collected in operation. Owned the full operational lifecycle: from hands-on helpdesk and hardware repairs to critical incident response and postmortem runbooks.
 - **Production AI & LLM Engineering (1 year):** Worked at LSD-DELL building enterprise-grade LLM agents for customer support. Shipped production Python integrated into corporate CI/CD pipelines, implementing tool calling, MCP servers, advanced RAG architectures with hybrid retrieval (BM25 + dense vector + RRF) and cross-encoder reranking, full tracing and evaluation via Arize Phoenix, and prompt-injection security hardening.
 - **Microelectronics & Chip Design (Current):** Resident of CI Inovador (MCTI/Softex) on the Digital Systems track at UFCG, full time: RTL in SystemVerilog, logic synthesis, verification, and physical design.
 - **Technical Leadership (5 months):** Tech lead of an AI engineering team on a public-sector project, setting the architecture of multi-agent systems orchestrated with LangGraph, self-hosted local LLM inference (Ollama and llama.cpp), code review standards, test coverage, and hands-on technical mentoring.
@@ -33,14 +33,14 @@ Complete ownership from the ground up: I build the physical rack and network und
 - **Reliability & Incident:** On-call (primary operator), incident response, runbook authoring, disaster recovery (DR) drills, encrypted restore validation (Restic), failover procedures, postmortem follow-up, toil reduction
 - **Observability:** Checkmk, Zabbix, ntopng, NUT (Network UPS Tools), custom telemetry dashboards (Python/Flask); Prometheus & Grafana (in progress)
 - **Containers & Virtualization:** Docker, Docker Compose, Podman, KVM, Proxmox, Kubernetes (lab / k3s in progress), container hardening
-- **Infrastructure as Code & Automation:** Ansible, Terraform (lab), Bash scripting, Python automation
+- **Infrastructure as Code & Automation:** Ansible, Terraform (Proxmox), Bash scripting, Python automation
 - **CI/CD:** GitHub Actions (test, build, and release pipelines)
 - **Networking:** VLANs (802.1Q), trunking, link aggregation (LAG), pfSense, DNS stack, OpenWrt, UniFi Controller, TCP/IP
 - **Security:** Default-deny firewall policies, Suricata (IDS/IPS), OpenVAS, Bitwarden (secrets management), secrets hygiene, prompt-injection testing
 - **Cloud & Platforms:** On-prem / self-hosted systems, Linux (Debian, Ubuntu, Rocky Linux), FreeBSD (pfSense), AWS (VPC, IAM, EC2, S3 in progress)
-- **Programming Languages:** Python (production), Bash, C++, Rust, TypeScript, Java; Go (in progress)
+- **Programming Languages:** Python (production), Bash, C, C++, Rust, TypeScript, Java; Go (in progress)
 - **Digital Design & Microelectronics:** SystemVerilog/Verilog, finite state machines, Cadence Virtuoso (schematic, layout, DRC, LVS), Cadence Genus (synthesis), Icarus Verilog, Verilator, Yosys, GTKWave
-- **AI & LLM Engineering:** LangChain, LangGraph (multi-agent systems), local models (Ollama, llama.cpp), MCP (Model Context Protocol), RAG, hybrid search (BM25 + dense + RRF), BGE-reranker, vector databases, Pydantic structured outputs, Arize Phoenix (evals & tracing)
+- **AI & LLM Engineering:** LangChain, LangGraph (multi-agent systems), FastAPI, local models (Ollama, llama.cpp), QLoRA / fine-tuning, MCP (Model Context Protocol), RAG, hybrid search (BM25 + dense + RRF), BGE-reranker, vector databases, Pydantic structured outputs, Arize Phoenix (evals & tracing)
 
 
 ### Experience
@@ -55,7 +55,7 @@ Complete ownership from the ground up: I build the physical rack and network und
 
 - In the Introduction to Microelectronics module, designed a CMOS inverter in Cadence Virtuoso: schematic, simulation, and layout, checked with DRC and LVS.
 - In Digital Systems Design (480 hours), writing RTL in SystemVerilog (combinational and sequential logic, finite state machines), running logic synthesis in Cadence Genus, and verifying with self-checking testbenches. The module also covers physical design plus ASIC and FPGA architectures.
-- Final project in progress: the Neander processor in Verilog, with an added SUB instruction and a 3x3 matrix multiplication read from BRAM, simulated before synthesis and again with post-synthesis delays.
+- Final project completed: designed the Neander processor in Verilog with an added SUB instruction and 3x3 matrix multiplication read from BRAM, validated in pre-synthesis and post-synthesis simulation with real delays.
 
 ### **Tech Lead, AI Engineering** – LSD, UFCG (project with a Brazilian government agency)
 *May 2026 – September 2026*  
@@ -66,7 +66,7 @@ Technical lead of a small AI engineering team on a public-sector project, workin
 - Architected and guided the project's technical stack: **Python**, **local LLMs**, self-hosted inference via **Ollama** and **llama.cpp**, and **multi-agent systems orchestrated with LangGraph**.
 - Set technical direction, system design, and architectural decisions for agent execution and pipeline reliability.
 - Conducted thorough code reviews across the codebase to ensure consistency, test coverage, and reliability.
-- Managed task breakdowns and sprint planning, and gave direct technical guidance to the engineering team.
+- Managed task breakdowns, sprint planning, and iterative functional prototype deliveries every sprint, providing direct technical guidance to the engineering team.
 
 ### **AI / LLM Engineer & Applied Researcher** – LSD-DELL, UFCG
 *April 2025 – April 2026 (Part-time)*  
@@ -86,7 +86,7 @@ Part of a cross-functional team building **LLM-powered agents** for Dell custome
 - Developed an enterprise **FAQ system on Retrieval-Augmented Generation (RAG)** using a **vector database** for similarity search over customer-support documentation.
 - Integrated **internally hosted embedding models** (served via the OpenAI-compatible API) to encode documents and queries.
 - Implemented and benchmarked **hybrid search**: combining **BM25** (lexical) with dense vector retrieval, fused via **RRF (Reciprocal Rank Fusion)**, measured against earlier retrieval baselines.
-- Integrated **reranking** with **BGE-reranker / cross-encoder** models over initial retrieval stages, significantly boosting top-k precision before passing context to the LLM.
+- Integrated **reranking** with **BGE-reranker / cross-encoder** models over initial retrieval stages, achieving a **~5–10% precision gain** measured in Arize Phoenix before passing context to the LLM.
 - Authored evaluation reports on RAG system performance, retrieval quality, and implementation status.
 
 #### LLM Evaluation, Benchmarking & Observability
@@ -95,7 +95,7 @@ Part of a cross-functional team building **LLM-powered agents** for Dell custome
   - Analyzed **agent behavior**, **response quality**, **throughput**, and **token-cost** trade-offs.
   - Profiled execution tracing across agent steps to debug tool-use and retrieval paths.
 - Evaluated open and proprietary models on public benchmarks (**MMMLU** for multilingual general knowledge, **MGSM** for multilingual math reasoning) to guide data-driven model selection.
-- Wrote new questions for the internal evaluation dataset and substantially expanded the number of test cases, covering more scenarios and variations.
+- Wrote new questions for the internal evaluation dataset, expanding test coverage by **~3x (+200%)** across more scenarios and edge cases.
 
 ### **System Administrator / Reliability Engineer (Sole on-call operator)** – SPLab, UFCG (Part-time)
 *Nov 2023 – April 2025*  
@@ -128,7 +128,7 @@ Being the sole person meant platform engineering and physical operations were th
 #### Observability & Monitoring
 - Built and operated the observability stack: migrated from a broken, unmaintained Zabbix install to **Checkmk**, complemented by **ntopng** for traffic inspection, providing host and service availability metrics.
 - Configured **alerting and on-call notification workflows** for host and service disruptions, reducing time to detection.
-- Developed a custom **monitoring dashboard** (Python, Flask, Chart.js) on top of **NUT (Network UPS Tools)**, accumulating 255k+ log lines to track battery telemetry and runtime during live utility outages.
+- Developed a custom **monitoring dashboard** (Python, Flask, Chart.js) on top of **NUT (Network UPS Tools / upslog)**, accumulating 255k+ readings to track battery health and runtime during operation and live utility outages.
 - Extended UPS battery runtime for the campus internet concentrator, sustaining ~1 hour of continuous connectivity during blackouts (stopwatch-timed).
 
 #### Security & Access Control
@@ -187,7 +187,7 @@ Being the sole person meant platform engineering and physical operations were th
 ### Education
 
 ---
-**BSc in Computer Science** · Universidade Federal de Campina Grande · 2022 – 2026  
+**BSc in Computer Science** · Universidade Federal de Campina Grande · 2022 – 2026 (completed)  
 **Microelectronics Residency, Digital Systems Track** · CI Inovador (MCTI/Softex), UFCG hub · 2026 – Present
 
 
@@ -199,7 +199,12 @@ Being the sole person meant platform engineering and physical operations were th
 
 ### Selected Projects
 
-- **[UPS Energy Monitor](https://bitssand.blog/projects/power-ups-front/)**: Python, Flask, Chart.js, NUT, Docker. Monitoring and telemetry dashboard with 255k+ real log entries tracking battery health and runtime through power outages.
+- **[TCC — Test Maker Platform](https://github.com/VitorHolandaI/tcc)**: Python, FastAPI, MediaPipe, PyAnnote, React, PostgreSQL, Docker. Multimodal proctoring platform with 7 microservices, WebSockets (screen, webcam, audio), gaze tracking, and speaker diarization.
+- **[Perfo](https://github.com/VitorHolandaI/perfo-src)**: Rust, QML. Linux performance monitor with a 7-pane TUI (CPU, IO, NET, MEM, disks, GPU, history), JSON CLI, and published Quickshell plugin, with tests and CI.
+- **[Split Models](https://github.com/VitorHolandaI/split_models)**: Python, `llama.cpp` RPC. Distributed LLM inference across LAN machines with benchmarks, deployment scripts, and tests.
+- **[Manacá-1B for FastAPI](https://github.com/VitorHolandaI/manaca_tests)**: Python, PyTorch, QLoRA, FastAPI. Extended tokenizer, continued pre-training, and QLoRA SFT on Manacá-1B (LNCC) for Portuguese FastAPI/SQLAlchemy generation (182/182 CRUD tests passing on 12 unseen entities, 97.8% class-name accuracy).
+- **[Meshtastic LLM Gateway](https://github.com/VitorHolandaI/meshtastic_llm)**: Python, OpenVINO, LoRa. Offline gateway answering Meshtastic radio messages with a local LLM, CI, and 98% test coverage.
+- **[UPS Energy Monitor](https://bitssand.blog/projects/power-ups-front/)**: Python, Flask, Chart.js, NUT (`upslog`), Docker. Telemetry dashboard with 255k+ readings tracking UPS voltage, load, and runtime.
 - **[WhiteList](https://bitssand.blog/projects/whitelist/)**: Bash, iptables, ufw. Exam-time default-deny firewall orchestrating dynamic domain whitelisting and access enforcement.
 - **[Servitor Assistant](https://bitssand.blog/projects/servitor-assistant/)**: Python, FastAPI, LangChain, Ollama, Vosk, Piper TTS, Raspberry Pi. Self-hosted edge voice assistant with local LLM inference.
 
@@ -208,10 +213,10 @@ Being the sole person meant platform engineering and physical operations were th
 ---
 
 <div class="cv-no-print" markdown="1">
-### 📄 Download
+### Download
 
 <button type="button" class="cv-print-btn" data-cv-pdf="">Full PDF</button>
-<button type="button" class="cv-print-btn" data-cv-pdf="/cv/short/?imprimir">Short PDF (2 pages)</button>
+<button type="button" class="cv-print-btn" data-cv-pdf="/cv/short/?imprimir">Short PDF (1 page)</button>
 
 Tip: in the browser print dialog, choose "Save as PDF" and disable headers/footers for a clean output. The short version can also be read at [/cv/short/](/cv/short/).
 

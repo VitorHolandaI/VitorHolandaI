@@ -8,64 +8,58 @@ lang: en
 <span class="cv-curto"></span>
 
 <div class="cv-no-print" markdown="1">
-Short version, two pages. [Full version](/cv/) · 🇧🇷 [Versão em Português](/cv-pt/curto/)
+Short version (1 page). [Full version](/cv/) · 🇧🇷 [Versão em Português](/cv-pt/curto/)
 </div>
 
 ## Vitor Holanda
 
-Contact: vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com
-
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projects](https://bitssand.blog/projects/)
-
-Full CV, with the detail behind each line: [bitssand.blog/cv](https://bitssand.blog/cv/)
+Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projects](https://bitssand.blog/projects/) · Full CV: [bitssand.blog/cv](https://bitssand.blog/cv/)
 
 ### Summary
 
-Computer Science graduate (UFCG). Currently a resident of CI Inovador on the Digital Systems track. Before that I was tech lead of an AI engineering team on a public-sector project, built production LLM agents for Dell customer support, and was the sole sysadmin and on-call operator of a ~20-room research building.
+BSc in Computer Science (UFCG) and Microelectronics Resident at CI Inovador (Digital Systems track). I worked as the sole sysadmin and on-call operator for a ~20-room research building, built LLM agents for Dell customer support, led an AI engineering team on a public-sector project, and now design digital circuits and RTL.
 
 ### Experience
 
-**Microelectronics Resident, Digital Systems Track** – [CI Inovador](https://ciinovador.softex.br/o-programa/) (MCTI/Softex), UFCG hub · *Oct 2026 – Present*
+**Microelectronics Resident, Digital Systems** · [CI Inovador](https://ciinovador.softex.br/o-programa/) (MCTI/Softex), UFCG · *Oct 2026 – Present*
 
-- The Brazilian Ministry of Science and Technology's microelectronics residency, run by Softex: 720 hours over 24 weeks, from transistor physics to tape-out, full time.
-- CMOS inverter in Cadence Virtuoso (layout, DRC, and LVS), RTL in SystemVerilog, synthesis in Cadence Genus, and the Neander processor in Verilog as the final project, in progress.
+- Full-time residency (720 h over 24 weeks): designed a CMOS inverter in Cadence Virtuoso (schematic, layout, DRC, and LVS) and wrote SystemVerilog RTL synthesized in Cadence Genus with self-checking testbenches.
+- Completed the Neander processor in Verilog with an added `SUB` instruction and 3x3 matrix multiplication read from BRAM, verified in pre- and post-synthesis delay simulations.
 
-**Tech Lead, AI Engineering** – LSD, UFCG (project with a Brazilian government agency) · *May 2026 – Sep 2026*
+**Tech Lead, AI Engineering** · LSD, UFCG (public sector) · *May 2026 – Sep 2026*
 
-- Set the architecture (Python, multi-agent systems with LangGraph, local models with Ollama and llama.cpp) and ran the code reviews, the sprints, and the team's technical guidance.
+- Set the Python architecture (LangGraph multi-agent workflows, local models on Ollama and llama.cpp), reviewed code across the team, and shipped working prototypes every sprint.
 
-**AI / LLM Engineer & Applied Researcher** – LSD-DELL, UFCG · *Apr 2025 – Apr 2026 (part-time)*
+**AI / LLM Engineer & Applied Researcher** · LSD-DELL, UFCG · *Apr 2025 – Apr 2026*
 
-- LLM agents for Dell customer support in Python (LangChain, LangGraph, tool calling, MCP), shipped through CI/CD, with Pydantic structured outputs and prompt-injection testing.
-- Enterprise FAQ on RAG: hybrid search (BM25 + dense vectors, fused with RRF) and reranking with BGE-reranker.
-- LLM evaluation in Arize Phoenix and on public benchmarks (MMMLU, MGSM); expanded the internal evaluation dataset with new questions.
+- Built LLM agents for Dell customer support in Python (LangChain, LangGraph, tool calling, MCP), with CI/CD, Pydantic structured outputs, and prompt-injection tests.
+- Shipped corporate RAG with hybrid search (BM25 + dense vectors + RRF) and BGE-reranker, gaining ~5–10% precision in Arize Phoenix; tripled (~3x) the internal eval dataset and benchmarked models on MMMLU and MGSM.
 
-**System Administrator / Reliability Engineer (sole on-call operator)** – SPLab, UFCG · *Nov 2023 – Apr 2025 (part-time)*
+**System Administrator / SRE (sole on-call)** · SPLab, UFCG · *Nov 2023 – Apr 2025*
 
-- Single-handedly responsible for the infrastructure of a ~20-room building: servers, network, virtualization, firewall, monitoring, and incident response.
-- ~20 VLANs across a network that was flat, and structured cabling that replaced 100 Mb/s links with stable 1 Gb/s.
-- Two new servers on Proxmox/KVM, and encrypted backups with Restic over ZFS in RAID 10, with recurring restore drills.
-- Checkmk, ntopng, and a UPS dashboard (Python, Flask, NUT) that held ~1 hour of connectivity through live outages; pfSense in cold standby for failover, and post-incident runbooks.
+- Ran the entire infrastructure of a ~20-room building on my own: segmented a flat network into ~20 VLANs (802.1Q) and replaced 100 Mb/s cabling with stable 1 Gb/s links.
+- Built 2 physical servers (Proxmox/KVM) and set up encrypted Restic backups on ZFS RAID 10 with recurring restore drills, plus self-hosted Bitwarden (RBAC), Suricata, and OpenVAS.
+- Migrated monitoring to Checkmk and ntopng, built a UPS telemetry dashboard (NUT/upslog, Python/Flask) that held ~1h of internet during blackouts, kept a cold-standby pfSense box via Wake-on-LAN, and wrote postmortem runbooks.
 
-**Volunteer** – UFCG · *2023 – Present*: IT support for the Computer Science department (Guardians Group), the "Imagem Prova" hardened boot image for exams, and tutoring in graph theory, concurrent programming, and algorithm design.
+**Volunteer** · UFCG · *2023 – Present*: CS department IT support (Guardians Group), `whiteList` firewall and hardened "Imagem Prova" exam boot image, and tutoring in graph theory, concurrent programming, and algorithms.
 
 ### Skills
 
 - **Digital design:** SystemVerilog/Verilog, Cadence Virtuoso, Cadence Genus, Icarus Verilog, Verilator, Yosys, GTKWave
-- **AI and LLM:** LangChain, LangGraph, MCP, RAG, hybrid search, BGE-reranker, Ollama, llama.cpp, Pydantic, Arize Phoenix
-- **Infrastructure and SRE:** Linux, Proxmox/KVM, Docker, Ansible, ZFS, Restic, pfSense, VLANs, Checkmk, GitHub Actions; Kubernetes, Terraform, and AWS in progress
-- **Languages:** Python (production), Bash, C++, Rust, TypeScript, Java; Go in progress
+- **AI & LLM:** LangChain, LangGraph, MCP, RAG (BM25/RRF), BGE-reranker, Ollama, llama.cpp, QLoRA, Pydantic, Arize Phoenix, FastAPI
+- **Infra & SRE:** Linux, Proxmox/KVM, Docker, Ansible, Terraform, ZFS, Restic, pfSense, VLANs (802.1Q), Checkmk, GitHub Actions
+- **Languages:** Python, Bash, C, C++, SystemVerilog, Rust, TypeScript, Java
 
-### Education and languages
+### Education & Languages
 
-- **BSc in Computer Science** · UFCG · 2022 – 2026
-- **Microelectronics Residency, Digital Systems Track** · CI Inovador (MCTI/Softex), UFCG hub · 2026 – Present
-- Portuguese native · English advanced
+- **BSc in Computer Science** · Universidade Federal de Campina Grande (UFCG) · 2022 – 2026 (completed)
+- **Languages:** Portuguese (native) · English (advanced)
 
 <div class="cv-no-print" markdown="1">
-### 📄 Download
+### Download
 
-<button type="button" class="cv-print-btn" data-cv-pdf="">Save as PDF (2 pages)</button>
+<button type="button" class="cv-print-btn" data-cv-pdf="">Save as PDF (1 page)</button>
 
 Tip: in the browser print dialog, choose "Save as PDF" and disable headers/footers.
 
