@@ -14,7 +14,7 @@ Variante Infraestrutura / SRE (1 página · `noindex`). [Variantes](/cv-variante
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Infra](https://bitssand.blog/infra/) · [Post-mortems](https://bitssand.blog/everydaysbugs/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Infra](https://bitssand.com/infra/) · [Post-mortems](https://bitssand.com/everydaysbugs/)
 
 ### Resumo
 
@@ -42,8 +42,8 @@ Bacharel em Ciência da Computação (UFCG). Fui o único administrador de siste
 ### Projetos de Infraestrutura e Automação
 
 - **[Perfo](https://github.com/VitorHolandaI/perfo-src)**: Rust, QML. Monitor de performance Linux com TUI de 7 painéis (CPU, IO, NET, MEM, discos, GPU e histórico), CLI JSON e plugin Quickshell publicado, com testes e CI.
-- **[Monitor de Energia UPS](https://bitssand.blog/projects/power-ups-front-pt/)**: Python, Flask, Chart.js, NUT, Docker. Dashboard que processa logs contínuos do `upslog` para acompanhar tensão, carga e autonomia de nobreaks.
-- **[WhiteList](https://bitssand.blog/projects/whitelist-pt/)** e **[Proxmox + Terraform](https://bitssand.blog/jekyll/update/2026/06/01/proxmox-terraform.html)**: firewall default-deny com whitelisting dinâmico de domínios em provas e provisionamento IaC com Terraform e cloud-init no Proxmox.
+- **[Monitor de Energia UPS](https://bitssand.com/projects/power-ups-front-pt/)**: Python, Flask, Chart.js, NUT, Docker. Dashboard que processa logs contínuos do `upslog` para acompanhar tensão, carga e autonomia de nobreaks.
+- **[WhiteList](https://bitssand.com/projects/whitelist-pt/)** e **[Proxmox + Terraform](https://bitssand.com/jekyll/update/2026/06/01/proxmox-terraform.html)**: firewall default-deny com whitelisting dinâmico de domínios em provas e provisionamento IaC com Terraform e cloud-init no Proxmox.
 
 ### Habilidades
 

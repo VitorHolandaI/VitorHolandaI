@@ -14,7 +14,7 @@ Short version (1 page). [Full version](/cv/) · 🇧🇷 [Versão em Português]
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projects](https://bitssand.blog/projects/) · Full CV: [bitssand.blog/cv](https://bitssand.blog/cv/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.com/) · [Projects](https://bitssand.com/projects/) · Full CV: [bitssand.com/cv](https://bitssand.com/cv/)
 
 ### Summary
 

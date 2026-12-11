@@ -4,7 +4,7 @@ I build the infrastructure and the network underneath, and the AI systems that r
 
 At home, I run things that have no business being run at home, and I write down what breaks: mostly Linux, self-hosted everything, networks, LLM plumbing, microcontrollers, and keyboards I keep rebuilding instead of finishing.
 
-### [everydaysbugs](https://bitssand.blog/everydaysbugs/)
+### [everydaysbugs](https://bitssand.com/everydaysbugs/)
 
 The bugs that ate an afternoon. I publish the wrong path too, because the wrong path is the part worth reading. Last one: a Wi-Fi driver bug that turned out to be a tablet in the living room holding my IP.
 
@@ -15,9 +15,9 @@ The bugs that ate an afternoon. I publish the wrong path too, because the wrong 
 - **[poscomp_ai](https://github.com/VitorHolandaI/poscomp_ai)**: study platform and pipeline classifying 1,600+ POSCOMP exam questions across 23 years using local LLMs (Ollama) with custom mock exam generation.
 - **[relogio-arduino](https://github.com/VitorHolandaI/relogio-arduino)**: custom Arduino C++ digital watch featuring GPS, RTC, stopwatch, RF module for building gate remote control, and laser.
 
-### [bitssand.blog](https://bitssand.blog/)
+### [bitssand.com](https://bitssand.com/)
 
-- **[All Projects](https://bitssand.blog/projects/)**: homelab, hardware, and tools built outside work.
+- **[All Projects](https://bitssand.com/projects/)**: homelab, hardware, and tools built outside work.
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=VitorHolandaI&show_icons=true&theme=midnight-purple" alt="Vitor's GitHub Stats" />
@@ -25,7 +25,7 @@ The bugs that ate an afternoon. I publish the wrong path too, because the wrong 
 </p>
 
 <p align="center">
-  <a href="https://bitssand.blog/">
+  <a href="https://bitssand.com/">
     <img src="header.svg" width="600" height="300" alt="Cyber Wall" />
   </a>
 </p>

@@ -15,7 +15,7 @@ Microelectronics / RTL variant (1 page · `noindex`). [Variants](/cv-variantes/)
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [IC Blog](https://bitssand.blog/ci/) · [Projects](https://bitssand.blog/projects/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [IC Blog](https://bitssand.com/ci/) · [Projects](https://bitssand.com/projects/)
 
 ### Summary
 
@@ -39,8 +39,8 @@ BSc in Computer Science (UFCG) and Microelectronics Resident at CI Inovador (Dig
 
 ### Hardware, RTL & Systems Projects
 
-- **[3D CMOS & Semiconductor Visualizers](https://bitssand.blog/ci/)**: Three.js. Interactive 3D CMOS layout models (NAND3, inverter), transistor structures (Planar, FinFET, GAA), and Brazil's silicon organization map.
-- **[Discrete-Gate 7-Segment Decoder](https://bitssand.blog/2026/11/16/nota-para-sete-segmentos-com-portas.html)**: soldered AND/OR/NOT logic gates decoding 4-bit inputs to a 7-segment display without a microcontroller.
+- **[3D CMOS & Semiconductor Visualizers](https://bitssand.com/ci/)**: Three.js. Interactive 3D CMOS layout models (NAND3, inverter), transistor structures (Planar, FinFET, GAA), and Brazil's silicon organization map.
+- **[Discrete-Gate 7-Segment Decoder](https://bitssand.com/ci/2026/11/16/nota-para-sete-segmentos-com-portas.html)**: soldered AND/OR/NOT logic gates decoding 4-bit inputs to a 7-segment display without a microcontroller.
 - **[MeshTCP](https://github.com/VitorHolandaI/meshtastic_file_transfer)**: Python, LoRa. File transfer protocol over Meshtastic radio with fragmentation, per-chunk ACK, retransmission, and MD5 verification, with tests and CI.
 - **[Roomba 40K](https://github.com/VitorHolandaI/roomba_40k), [Arduino Clock](https://github.com/VitorHolandaI/relogio-arduino) & [KMK Keyboard](https://github.com/VitorHolandaI/teclado3)**: Raspberry Pi 3B+ (Create 2 Open Interface + camera), Arduino (C++/3D), and Raspberry Pi Pico with 16x2 LCD.
 

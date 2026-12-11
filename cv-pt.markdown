@@ -12,7 +12,7 @@ Versão completa. [Versão curta, 1 página](/cv-pt/curto/) · 🇺🇸 [English
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com
 
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projetos](https://bitssand.blog/projects/) · [Infra](https://bitssand.blog/infra/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.com/) · [Projetos](https://bitssand.com/projects/) · [Infra](https://bitssand.com/infra/)
 
 
 ### Resumo
@@ -203,11 +203,11 @@ Ser a única pessoa significava que engenharia de plataforma e operação físic
 - **[Split Models](https://github.com/VitorHolandaI/split_models)**: Python, `llama.cpp` RPC. Inferência distribuída de LLMs entre máquinas em LAN, com benchmarks, scripts de deploy e testes.
 - **[Manacá-1B para FastAPI](https://github.com/VitorHolandaI/manaca_tests)**: Python, PyTorch, QLoRA, FastAPI. Extensão de tokenizer, pré-treino continuado e SFT com QLoRA sobre o Manacá-1B (LNCC) para gerar APIs FastAPI/SQLAlchemy em português (182/182 testes de CRUD passando em 12 entidades não vistas, 97,8% de acerto no nome da classe).
 - **[Meshtastic LLM Gateway](https://github.com/VitorHolandaI/meshtastic_llm)**: Python, OpenVINO, LoRa. Gateway offline que responde mensagens de rádio Meshtastic via LLM local, com CI e 98% de cobertura de testes.
-- **[Monitor de Energia UPS](https://bitssand.blog/projects/power-ups-front-pt/)**: Python, Flask, Chart.js, NUT (`upslog`), Docker. Dashboard de telemetria com mais de 255 mil leituras acompanhando tensão, carga e autonomia de nobreaks.
-- **[WhiteList](https://bitssand.blog/projects/whitelist-pt/)**: Bash, iptables, ufw. Solução de firewall default-deny orquestrando controle de acesso e whitelisting dinâmico de domínios em ambiente de provas.
-- **[Servitor Assistant](https://bitssand.blog/projects/servitor-assistant-pt/)**: Python, FastAPI, LangChain, Ollama, Vosk, Piper TTS, Raspberry Pi. Assistente de voz auto-hospedado para edge computing com inferência local de LLM.
+- **[Monitor de Energia UPS](https://bitssand.com/projects/power-ups-front-pt/)**: Python, Flask, Chart.js, NUT (`upslog`), Docker. Dashboard de telemetria com mais de 255 mil leituras acompanhando tensão, carga e autonomia de nobreaks.
+- **[WhiteList](https://bitssand.com/projects/whitelist-pt/)**: Bash, iptables, ufw. Solução de firewall default-deny orquestrando controle de acesso e whitelisting dinâmico de domínios em ambiente de provas.
+- **[Servitor Assistant](https://bitssand.com/projects/servitor-assistant-pt/)**: Python, FastAPI, LangChain, Ollama, Vosk, Piper TTS, Raspberry Pi. Assistente de voz auto-hospedado para edge computing com inferência local de LLM.
 
-[Todos os projetos](https://bitssand.blog/projects/) · Post-mortems e análises de incidentes em [bitssand.blog/everydaysbugs](https://bitssand.blog/everydaysbugs/)
+[Todos os projetos](https://bitssand.com/projects/) · Post-mortems e análises de incidentes em [bitssand.com/everydaysbugs](https://bitssand.com/everydaysbugs/)
 
 ---
 

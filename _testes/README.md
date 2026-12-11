@@ -1,7 +1,7 @@
 # _testes
 
 Os testes do JavaScript do site. A pasta começa com `_`, então o Jekyll não a
-publica: os testes ficam no repositório e não vão para bitssand.blog.
+publica: os testes ficam no repositório e não vão para bitssand.com.
 
 - `cv-pdf.test.js` - testa `../assets/cv-pdf.js`, que liga os botões de PDF
   das páginas de currículo (`cv-pt.markdown`, `cv-pt-curto.markdown` e

@@ -15,7 +15,7 @@ Infrastructure / SRE variant (1 page · `noindex`). [Variants](/cv-variantes/) �
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Infra](https://bitssand.blog/infra/) · [Postmortems](https://bitssand.blog/everydaysbugs/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Infra](https://bitssand.com/infra/) · [Postmortems](https://bitssand.com/everydaysbugs/)
 
 ### Summary
 
@@ -43,8 +43,8 @@ BSc in Computer Science (UFCG). I worked as the sole sysadmin and on-call operat
 ### Infrastructure & Automation Projects
 
 - **[Perfo](https://github.com/VitorHolandaI/perfo-src)**: Rust, QML. Linux performance monitor with a 7-pane TUI (CPU, IO, NET, MEM, disks, GPU, history), JSON CLI, and published Quickshell plugin, with tests and CI.
-- **[UPS Energy Monitor](https://bitssand.blog/projects/power-ups-front/)**: Python, Flask, Chart.js, NUT, Docker. Dashboard parsing continuous `upslog` telemetry to track UPS voltage, load, and runtime.
-- **[WhiteList](https://bitssand.blog/projects/whitelist/)** and **[Proxmox + Terraform](https://bitssand.blog/jekyll/update/2026/06/01/proxmox-terraform.html)**: default-deny exam firewall with dynamic domain whitelisting and Terraform/cloud-init provisioning on Proxmox.
+- **[UPS Energy Monitor](https://bitssand.com/projects/power-ups-front/)**: Python, Flask, Chart.js, NUT, Docker. Dashboard parsing continuous `upslog` telemetry to track UPS voltage, load, and runtime.
+- **[WhiteList](https://bitssand.com/projects/whitelist/)** and **[Proxmox + Terraform](https://bitssand.com/jekyll/update/2026/06/01/proxmox-terraform.html)**: default-deny exam firewall with dynamic domain whitelisting and Terraform/cloud-init provisioning on Proxmox.
 
 ### Skills
 

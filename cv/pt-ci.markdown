@@ -14,7 +14,7 @@ Variante Microeletrônica / RTL (1 página · `noindex`). [Variantes](/cv-varian
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog CI](https://bitssand.blog/ci/) · [Projetos](https://bitssand.blog/projects/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog CI](https://bitssand.com/ci/) · [Projetos](https://bitssand.com/projects/)
 
 ### Resumo
 
@@ -38,8 +38,8 @@ Bacharel em Ciência da Computação (UFCG) e residente em Microeletrônica no C
 
 ### Projetos em Hardware, RTL e Sistemas
 
-- **[Visualizadores 3D CMOS e Semicondutores](https://bitssand.blog/ci/)**: Three.js. Modelos interativos de layout CMOS (NAND3 e inversor), transistores (Planar, FinFET, GAA) e mapa de organizações de silício no Brasil.
-- **[Decodificador 7 Segmentos Discreto](https://bitssand.blog/2026/11/16/nota-para-sete-segmentos-com-portas.html)**: portas AND, OR e inversores soldadas em placa ilhada para decodificar entrada de 4 bits em display de 7 segmentos sem microcontrolador.
+- **[Visualizadores 3D CMOS e Semicondutores](https://bitssand.com/ci/)**: Three.js. Modelos interativos de layout CMOS (NAND3 e inversor), transistores (Planar, FinFET, GAA) e mapa de organizações de silício no Brasil.
+- **[Decodificador 7 Segmentos Discreto](https://bitssand.com/ci/2026/11/16/nota-para-sete-segmentos-com-portas.html)**: portas AND, OR e inversores soldadas em placa ilhada para decodificar entrada de 4 bits em display de 7 segmentos sem microcontrolador.
 - **[MeshTCP](https://github.com/VitorHolandaI/meshtastic_file_transfer)**: Python, LoRa. Protocolo de transferência de arquivos sobre rádio Meshtastic com fragmentação, ACK por chunk, retransmissão e MD5, com testes e CI.
 - **[Roomba 40K](https://github.com/VitorHolandaI/roomba_40k), [Relógio Arduino](https://github.com/VitorHolandaI/relogio-arduino) e [Teclado KMK](https://github.com/VitorHolandaI/teclado3)**: Raspberry Pi 3B+ (Create 2 Open Interface + câmera), Arduino (C++/3D) e Raspberry Pi Pico com LCD 16x2.
 

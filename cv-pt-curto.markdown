@@ -13,7 +13,7 @@ Versão curta (1 página). [Versão completa](/cv-pt/) · 🇺🇸 [English vers
 ## Vitor Holanda
 
 Campina Grande, PB · vitor.holanda@ccc.ufcg.edu.br · bartmoss77@tutanota.com  
-[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.blog/) · [Projetos](https://bitssand.blog/projects/) · Completo: [bitssand.blog/cv-pt](https://bitssand.blog/cv-pt/)
+[GitHub](https://github.com/VitorHolandaI) · [LinkedIn](https://www.linkedin.com/in/vitor-holanda-465b20259/) · [Blog](https://bitssand.com/) · [Projetos](https://bitssand.com/projects/) · Completo: [bitssand.com/cv-pt](https://bitssand.com/cv-pt/)
 
 ### Resumo
 
