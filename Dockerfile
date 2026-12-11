@@ -42,7 +42,7 @@ RUN JEKYLL_ENV=production bundle exec jekyll build --destination /tmp/site
 # 1.30.6 e a CVE-2026-123634 (use-after-free no resolver, que o
 # `location = /api/github-views` alcanca) so tem correcao a partir do 1.30.7.
 # O nginx.conf deste repositorio faz o papel que a unprivileged fazia.
-FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+FROM nginx:1.30.9-alpine@sha256:f4d899d80aace5e118306956588eb256be0a1bcac97058d98e4788cd1c9082d5
 
 # O digest acima congela a imagem, o que torna o build reproduzivel e tambem
 # impede que ela receba correcao de pacote. A imagem de 2026-11-25 ja saiu com
@@ -69,6 +69,19 @@ COPY --chown=101:101 nginx.conf /etc/nginx/nginx.conf
 COPY --chown=101:101 nginx-default.conf /etc/nginx/conf.d/default.conf
 COPY --chown=101:101 nginx-security-headers.conf /etc/nginx/security-headers.conf
 COPY --from=site-builder --chown=101:101 /tmp/site /usr/share/nginx/html
+
+# Pre-compressao para o `gzip_static on` do nginx-default.conf. Comprimir no
+# build sai de graca e usa gzip -9, que o servidor nao usaria por requisicao.
+# So texto: png, jpg, mp4 e pdf ja estao comprimidos e gzip neles so gasta
+# espaco. O three.min.js, que domina as paginas de /ci/, cai de 589 KB para
+# 145 KB. O -k mantem o original, que o nginx ainda serve para cliente sem
+# Accept-Encoding: gzip.
+RUN find /usr/share/nginx/html -type f \
+      \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.xml' \
+      -o -name '*.json' -o -name '*.svg' -o -name '*.txt' \) \
+      -size +511c -exec gzip -9 -k {} + \
+ && chown -R 101:101 /usr/share/nginx/html
+
 USER 101:101
 EXPOSE 8080
 ENTRYPOINT []
