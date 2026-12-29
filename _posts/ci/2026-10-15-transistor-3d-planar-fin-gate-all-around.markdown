@@ -121,10 +121,10 @@ sheet.
   </div>
 
   <div class="n3-row n3-legend">
-    <span><span class="n3-swatch" style="background:#888780"></span>Silício (substrato, fin, sheet)</span>
-    <span><span class="n3-swatch" style="background:#E24B4A"></span>Porta</span>
-    <span><span class="n3-swatch" style="background:#D4537E"></span>Canal ligado</span>
-    <span><span class="n3-swatch n3-swatch--dot" style="background:#185FA5"></span>Elétron (corrente)</span>
+    <span><span class="n3-swatch n3-swatch--silicon"></span>Silício (substrato, fin, sheet)</span>
+    <span><span class="n3-swatch n3-swatch--poly"></span>Porta</span>
+    <span><span class="n3-swatch n3-swatch--channel"></span>Canal ligado</span>
+    <span><span class="n3-swatch n3-swatch--dot n3-swatch--gnd"></span>Elétron (corrente)</span>
   </div>
 </div>
 

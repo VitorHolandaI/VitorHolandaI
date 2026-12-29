@@ -143,7 +143,7 @@
     return `
       <li class="github-lang">
         <span class="github-lang__name">${escapeHtml(name)}</span>
-        <span class="github-lang__track"><span class="github-lang__bar" style="width:${share}%"></span></span>
+        <span class="github-lang__track"><span class="github-lang__bar" data-share="${share}"></span></span>
         <span class="github-lang__share">${escapeHtml(repos)}</span>
       </li>
     `;
@@ -159,6 +159,9 @@
     }
     const total = ranked.reduce((sum, item) => sum + item[1], 0);
     target.innerHTML = `<ul class="github-lang-list">${ranked.map((item) => languageRow(item, total)).join("")}</ul>`;
+    for (const bar of target.querySelectorAll(".github-lang__bar[data-share]")) {
+      bar.style.width = `${bar.dataset.share}%`;
+    }
   };
 
   const requestGitHub = async () => {

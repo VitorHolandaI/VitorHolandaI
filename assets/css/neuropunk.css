@@ -706,3 +706,16 @@ pre.highlight {
   border: 1px solid var(--np-hairline);
   background: var(--np-void);
 }
+
+/* Página 404 (extraído de 404.html para CSP style-src 'self') */
+.not-found-container {
+  margin: 10px auto;
+  max-width: 600px;
+  text-align: center;
+}
+.not-found-container h1 {
+  margin: 30px 0;
+  font-size: 4em;
+  line-height: 1;
+  letter-spacing: -1px;
+}

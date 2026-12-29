@@ -141,13 +141,13 @@ onde a corrente anda; o slider separa as camadas; os checkboxes ligam cada uma.
   </div>
 
   <div class="n3-row n3-legend">
-    <span><span class="n3-swatch n3-swatch--dot" style="background:#D85A30"></span>Corrente VDD → Y (carrega Y)</span>
-    <span><span class="n3-swatch n3-swatch--dot" style="background:#185FA5"></span>Corrente Y → GND (descarrega Y)</span>
-    <span><span class="n3-swatch" style="background:#D4537E"></span>Channel on</span>
-    <span><span class="n3-swatch" style="background:#EF9F27"></span>P+</span>
-    <span><span class="n3-swatch" style="background:#97C459"></span>N+</span>
-    <span><span class="n3-swatch" style="background:#E24B4A"></span>Poly</span>
-    <span><span class="n3-swatch" style="background:#378ADD"></span>Metal 1</span>
+    <span><span class="n3-swatch n3-swatch--dot n3-swatch--vdd"></span>Corrente VDD → Y (carrega Y)</span>
+    <span><span class="n3-swatch n3-swatch--dot n3-swatch--gnd"></span>Corrente Y → GND (descarrega Y)</span>
+    <span><span class="n3-swatch n3-swatch--channel"></span>Channel on</span>
+    <span><span class="n3-swatch n3-swatch--pplus"></span>P+</span>
+    <span><span class="n3-swatch n3-swatch--nplus"></span>N+</span>
+    <span><span class="n3-swatch n3-swatch--poly"></span>Poly</span>
+    <span><span class="n3-swatch n3-swatch--metal1"></span>Metal 1</span>
   </div>
 </div>
 
@@ -157,7 +157,7 @@ onde a corrente anda; o slider separa as camadas; os checkboxes ligam cada uma.
 
 ## Os taps N⁺ e P⁺
 
-<img src="{{ '/assets/ci/inverter-layout-ref.png' | relative_url }}" alt="Layout real do inversor no gpdk045" style="max-width:320px;border:1px solid var(--np-hairline);border-radius:6px">
+<img src="{{ '/assets/ci/inverter-layout-ref.png' | relative_url }}" alt="Layout real do inversor no gpdk045" class="ci-layout-ref">
 
 Essa é a célula no layout de verdade, pra comparar com o 3D. Repare que o tap N⁺ (VDD)
 fica acima do pMOS e o tap P⁺ (GND) abaixo do nMOS. As fileiras de 5 contatos são os

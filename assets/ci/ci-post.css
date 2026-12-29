@@ -100,6 +100,19 @@
 #n3-vis .n3-swatch--dot,
 #inv-vis .n3-swatch--dot,
 #t3-vis .n3-swatch--dot { border-radius: 50%; }
+.n3-swatch--vdd { background: #D85A30; }
+.n3-swatch--gnd { background: #185FA5; }
+.n3-swatch--channel { background: #D4537E; }
+.n3-swatch--pplus { background: #EF9F27; }
+.n3-swatch--nplus { background: #97C459; }
+.n3-swatch--poly { background: #E24B4A; }
+.n3-swatch--metal1 { background: #378ADD; }
+.n3-swatch--silicon { background: #888780; }
+.ci-layout-ref {
+  max-width: 320px;
+  border: 1px solid var(--np-hairline);
+  border-radius: 6px;
+}
 
 /* O esquematico e desenhado com currentColor pra seguir o modo de impressao. */
 .n3-schematic { width: 100%; height: auto; margin: 1.5rem 0; color: var(--np-text); }
