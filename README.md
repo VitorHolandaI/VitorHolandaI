@@ -15,6 +15,10 @@ The bugs that ate an afternoon. I publish the wrong path too, because the wrong 
 - **[poscomp_ai](https://github.com/VitorHolandaI/poscomp_ai)**: study platform and pipeline classifying 1,600+ POSCOMP exam questions across 23 years using local LLMs (Ollama) with custom mock exam generation.
 - **[relogio-arduino](https://github.com/VitorHolandaI/relogio-arduino)**: custom Arduino C++ digital watch featuring GPS, RTC, stopwatch, RF module for building gate remote control, and laser.
 
+### Even helped with this
+
+- **[openvinotoolkit/openvino#37937](https://github.com/openvinotoolkit/openvino/issues/37937)**: while building a mini Jarvis on my Omarchy setup, Whisper on the Intel NPU kept cutting off anything over 30 seconds. I isolated the missing `reset_state()` sync in `WhisperInferRequest` and posted reproducers with a small patch. The OpenVINO team took it from there, added unit tests, and merged the fix in [#39421](https://github.com/openvinotoolkit/openvino/pull/39421).
+
 ### [bitssand.com](https://bitssand.com/)
 
 - **[All Projects](https://bitssand.com/projects/)**: homelab, hardware, and tools built outside work.
