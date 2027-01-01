@@ -25,7 +25,7 @@ Bacharel em Ciência da Computação (UFCG), trabalhei como Líder Técnico de I
 **Líder Técnico, Engenharia de IA** · LSD, UFCG (setor público) · *Mai 2026 – Set 2026*
 
 - Defini a stack do projeto em Python, com modelos locais auto-hospedados (Ollama e llama.cpp) e sistemas multi-agentes orquestrados com LangGraph.
-- Reviseis os pull requests do time, cuidei da cobertura de testes e conduzi as sprints com entregas de protótipos funcionais a cada ciclo.
+- Revisei os pull requests do time, cuidei da cobertura de testes e conduzi as sprints com entregas de protótipos funcionais a cada ciclo.
 
 **Engenheiro de IA / LLM e Pesquisador Aplicado** · LSD-DELL, UFCG · *Abr 2025 – Abr 2026*
 

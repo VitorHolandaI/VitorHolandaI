@@ -207,10 +207,6 @@ Ser a única pessoa significava que engenharia de plataforma e operação físic
 - **[WhiteList](https://bitssand.com/projects/whitelist-pt/)**: Bash, iptables, ufw. Solução de firewall default-deny orquestrando controle de acesso e whitelisting dinâmico de domínios em ambiente de provas.
 - **[Servitor Assistant](https://bitssand.com/projects/servitor-assistant-pt/)**: Python, FastAPI, LangChain, Ollama, Vosk, Piper TTS, Raspberry Pi. Assistente de voz auto-hospedado para edge computing com inferência local de LLM.
 
-### Open Source
-
-- **[Intel OpenVINO (#37937)](https://github.com/openvinotoolkit/openvino/issues/37937)**: Reportei um bug de reutilização de estado do Whisper em NPU com reprodutores e um patch curto, usado pelo time do OpenVINO como base para a correção e os testes unitários mergeados no [PR #39421](https://github.com/openvinotoolkit/openvino/pull/39421).
-
 [Todos os projetos](https://bitssand.com/projects/) · Post-mortems e análises de incidentes em [bitssand.com/everydaysbugs](https://bitssand.com/everydaysbugs/)
 
 ---
