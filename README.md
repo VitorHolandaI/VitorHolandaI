@@ -17,7 +17,7 @@ The bugs that ate an afternoon. I publish the wrong path too, because the wrong 
 
 ### Even helped with this
 
-- **[openvinotoolkit/openvino#37937](https://github.com/openvinotoolkit/openvino/issues/37937)**: while building a mini Jarvis on my Omarchy setup, Whisper on the Intel NPU kept cutting off anything over 30 seconds. I isolated the missing `reset_state()` sync in `WhisperInferRequest` and posted reproducers with a small patch. The OpenVINO team took it from there, added unit tests, and merged the fix in [#39421](https://github.com/openvinotoolkit/openvino/pull/39421).
+- **[openvinotoolkit/openvino#37937](https://github.com/openvinotoolkit/openvino/issues/37937)**: while building a mini Jarvis on my Omarchy setup, the English-only Whisper model on the Intel NPU kept cutting off anything over 30 seconds. I isolated the missing `reset_state()` sync in `WhisperInferRequest` and posted reproducers with a small patch. The OpenVINO team took it from there, added unit tests, and merged the fix in [#39421](https://github.com/openvinotoolkit/openvino/pull/39421).
 
 ### [bitssand.com](https://bitssand.com/)
 
